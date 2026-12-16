@@ -4,7 +4,7 @@ A student-built platform for the University of South Carolina, bringing navigati
 
 Built by [Alyssia Gaston](https://alyssia-gaston.netlify.app) — Computer Science student at UofSC.
 
-**Launching for UofSC: August 18, 2026**
+**Project Status: Front-end prototype — currently in development.**
 
 ## What's in this repo
 
