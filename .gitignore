@@ -7,5 +7,9 @@ Thumbs.db
 *.swp
 
 # Temporary/debug files
+node_modules/
+coverage/
+*.log
 debug-*.html
 *-before-*.html
+

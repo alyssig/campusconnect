@@ -1,60 +1,65 @@
+![CampusConnect — campus discovery and community prototype](docs/header.svg)
+
 # CampusConnect
 
-**A campus discovery and community front-end prototype.**
+Campus discovery, dining, study spaces, and student communities in one interface. An independent front-end prototype by [Alyssia (Gabrielle) Gaston](https://alyssia-gaston.netlify.app/), built with **HTML, CSS, and JavaScript**.
 
-CampusConnect explores a single interface for University of South Carolina navigation, dining, study spaces, accessibility information, student groups, events, and recommendations.
+[Launch website](https://campusconnect-uofsc.netlify.app/) · [Platform source](platform/index.html) · [Implementation notes](docs/implementation.md)
 
-Built by [Alyssia (Gabrielle) Gaston](https://alyssia-gaston.netlify.app/).
+## What you can explore
 
-## Explore
+| Area | Implemented interactions |
+| --- | --- |
+| Discovery | Illustrated campus map, search, dining and study-space directories |
+| Community | Sample feed, posts, comments, groups, and direct-message interfaces |
+| Events | Event discovery and in-memory RSVP interactions |
+| Moderation | Client-side demonstration with sample reports and a word filter |
 
-- [Pre-launch website](https://campusconnect-uofsc.netlify.app/) — link provided by the project; availability has not been verified in this documentation update.
-- [Platform source](platform/index.html)
-- [Launch-page source](launch-page/index.html)
-
-## Implemented prototype interfaces
-
-The platform contains campus discovery, a social feed, groups and direct-message interfaces, event RSVP interactions, dining and study-space directories, and a moderation demonstration. These interactions use sample data in the browser.
-
-## Current boundaries
-
-- State is stored in memory and resets on refresh.
-- The user profile is hardcoded; there is no production authentication.
-- The campus map is illustrated rather than backed by a live mapping or routing API.
-- Busyness indicators are time-based estimates, not measured occupancy.
-- The word filter demonstrates client-side behavior; production moderation requires server-side enforcement.
-- No production backend or multi-user messaging service is included.
-- Dark mode is an initial implementation and needs further review.
-
-Supabase integration for database, authentication, and storage is planned.
+**Status: prototype in development.** These interactions use browser sample data. State resets on refresh; there is no shared messaging service or production authentication. The external launch website may differ from this source.
 
 ## Run locally
 
-No package installation or build step is required. Open either HTML entry point in a browser:
+No dependency installation or compilation is needed. Open `platform/index.html` or `launch-page/index.html` in a browser, keeping the neighboring CSS, JavaScript, and image files in place.
 
-- `launch-page/index.html`
-- `platform/index.html`
-
-Keep the image files alongside their respective HTML files. An optional local static server can be started from the repository root:
+For a local web server, run this from the repository root if Python is installed:
 
 ```sh
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/platform/` or `http://localhost:8000/launch-page/`.
+Open [the platform](http://localhost:8000/platform/) or [the launch page](http://localhost:8000/launch-page/).
 
-## Structure
+## Check the code
 
-- `launch-page/` — pre-launch page and associated image.
-- `platform/` — product prototype and supporting photographs.
-- `README.md` — project overview and limitations.
+With Node.js 22 or later:
 
-## Technology and design
+```sh
+npm run check
+```
 
-HTML, CSS, and JavaScript without a front-end framework or build system. The garnet, black, and white visual language combines editorial typography with terminal-inspired details. Google Fonts are loaded externally.
+This checks JavaScript syntax and runs dependency-free tests for initial rendering, literal display of user-entered text, and pagination. GitHub Actions runs the same command on pushes and pull requests. The tests use a small DOM fixture; browser layout, keyboard navigation, and compatibility still need manual review.
 
-## Next steps
+## Repository structure
 
-Implement persistent storage and authentication, replace simulated services where appropriate, and validate behavior through accessibility and usability testing. Interface presence does not imply production readiness.
+```text
+launch-page/          Marketing page, styles, script, and creator image
+platform/             Product prototype, styles, script, and campus images
+tests/                Functional tests using Node's built-in test runner
+docs/                 Project artwork and implementation notes
+.github/workflows/    Automated checks
+```
 
-This is an independent student project; no university endorsement is claimed.
+## Design and accessibility
+
+The interface combines garnet, black, and white with editorial typography and terminal-inspired details. The pages include skip links, visible keyboard focus, and reduced-motion styles. This is a starting point for accessibility testing, not a conformance claim. Google Fonts are loaded externally.
+
+## Current boundaries and next steps
+
+- State is held in memory; the displayed user is a prototype profile.
+- The map is illustrated. Routing, occupancy, and busyness are not live services.
+- Client-side moderation is a demonstration; server-side enforcement is future work.
+- The launch form uses Netlify Forms markup and requires a correctly configured deployment to collect submissions.
+- Persistent storage, authentication, and Supabase integration remain planned work.
+- Dark mode, mobile layouts, and keyboard flows need further usability testing.
+
+This is an independent student project. No University of South Carolina endorsement is claimed.

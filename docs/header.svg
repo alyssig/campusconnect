@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">CampusConnect</title><desc id="desc">Campus discovery and community. An independent front-end prototype.</desc>
+<rect width="1200" height="280" fill="#101012"/><path d="M0 276H1200" stroke="#b83c4b" stroke-width="8"/>
+<g fill="none" stroke="#343439"><path d="M865 0V280M985 0V280M1105 0V280M800 80H1200M800 160H1200M800 240H1200"/><path d="M823 224L901 181L969 199L1060 106L1170 72" stroke="#b83c4b" stroke-width="3"/></g>
+<circle cx="1060" cy="106" r="9" fill="#e9c9cd"/><text x="64" y="66" fill="#d9a7ad" font-size="15" font-family="monospace" letter-spacing="3">INDEPENDENT STUDENT PROJECT</text>
+<text x="60" y="145" fill="#f6f3ef" font-size="67" font-family="Georgia,serif">CampusConnect</text>
+<text x="64" y="193" fill="#cac8ca" font-size="21" font-family="Arial,sans-serif">Campus discovery. Student communities.</text>
+<text x="64" y="238" fill="#a4a0a5" font-size="14" font-family="monospace">HTML / CSS / JAVASCRIPT · FRONT-END PROTOTYPE</text></svg>
