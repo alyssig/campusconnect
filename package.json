@@ -1,0 +1,11 @@
+{
+  "name": "campusconnect-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Campus discovery and community front-end prototype for UofSC.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check platform/app.js && node --check launch-page/app.js && node --test"
+  },
+  "engines": { "node": ">=22" }
+}
